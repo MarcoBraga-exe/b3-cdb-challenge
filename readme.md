@@ -87,10 +87,25 @@ http://localhost:4200
 
 ---
 
-## Executando testes
+## Testes
 
-Na raiz da solução:
+### Backend (.NET)
+
+Executar os testes:
 
 ```bash
 dotnet test
+```
+
+A cobertura da camada lógica está acima de 90%, conforme solicitado no desafio.
+
+### Frontend (Angular)
+
+Como Stretch Goal, foram adicionados testes unitários no Angular.
+
+Executar os testes:
+
+```bash
+cd frontend/b3-cdb-web
+ng test
 ```
