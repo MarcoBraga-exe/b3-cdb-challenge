@@ -39,9 +39,10 @@ B3.Cdb
 │
 └── frontend
     └── b3-cdb-web
+```
 
+---
 
-	
 # Execução rápida
 
 A aplicação possui **backend (.NET)** e **frontend (Angular)**. Ambos devem estar executando simultaneamente.
@@ -87,9 +88,9 @@ http://localhost:4200
 
 ---
 
-## Testes
+# Testes
 
-### Backend (.NET)
+## Backend (.NET)
 
 Executar os testes:
 
@@ -97,11 +98,11 @@ Executar os testes:
 dotnet test
 ```
 
-A cobertura da camada lógica está acima de 90%, conforme solicitado no desafio.
+A cobertura da camada lógica está acima de **90%**, conforme solicitado no desafio.
 
-### Frontend (Angular)
+## Frontend (Angular)
 
-Como Stretch Goal, foram adicionados testes unitários no Angular.
+Como **Stretch Goal**, foram adicionados testes unitários no Angular.
 
 Executar os testes:
 
@@ -109,3 +110,6 @@ Executar os testes:
 cd frontend/b3-cdb-web
 ng test
 ```
+
+---
+
