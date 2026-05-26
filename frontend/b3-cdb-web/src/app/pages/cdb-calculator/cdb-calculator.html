@@ -1,0 +1,82 @@
+<div class="container">
+
+  <h1>
+    CDB Calculator
+  </h1>
+
+  <div class="form-group">
+
+    <label>
+      Initial Value
+    </label>
+
+    <input
+      type="number"
+      [(ngModel)]="initialValue"
+    />
+
+  </div>
+
+  <div class="form-group">
+
+    <label>
+      Months
+    </label>
+
+    <input
+      type="number"
+      [(ngModel)]="months"
+    />
+
+  </div>
+
+  <button
+    (click)="calculate()"
+    [disabled]="
+      initialValue <= 0 ||
+      months <= 1
+    ">
+
+    Calculate
+
+  </button>
+
+  @if (errorMessage) {
+
+    <p class="error">
+      {{ errorMessage }}
+    </p>
+  }
+
+  @if (result) {
+
+    <div class="result">
+
+      <h3>
+        Investment Result
+      </h3>
+
+      <p>
+        Gross Amount:
+        <strong>
+          {{
+            result.grossAmount
+            | currency:'BRL'
+          }}
+        </strong>
+      </p>
+
+      <p>
+        Net Amount:
+        <strong>
+          {{
+            result.netAmount
+            | currency:'BRL'
+          }}
+        </strong>
+      </p>
+
+    </div>
+  }
+
+</div>

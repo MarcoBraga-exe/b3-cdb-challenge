@@ -1,0 +1,23 @@
+# .NET
+bin/
+obj/
+
+# Testes e coverage
+TestResults/
+coveragereport/
+
+# VS / VS Code
+.vs/
+.vscode/
+
+# Angular
+node_modules/
+.angular/
+dist/
+
+# Logs
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db

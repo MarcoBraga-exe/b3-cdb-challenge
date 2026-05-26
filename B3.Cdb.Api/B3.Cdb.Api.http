@@ -1,0 +1,6 @@
+@B3.Cdb.Api_HostAddress = http://localhost:5047
+
+GET {{B3.Cdb.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
