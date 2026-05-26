@@ -6,26 +6,32 @@
 
   <div class="form-group">
 
-    <label>
+    <label for="initialValue">
       Initial Value
     </label>
 
     <input
+      id="initialValue"
       type="number"
       [(ngModel)]="initialValue"
+      min="1"
+      placeholder="Enter a positive value"
     />
 
   </div>
 
   <div class="form-group">
 
-    <label>
+    <label for="months">
       Months
     </label>
 
     <input
+      id="months"
       type="number"
       [(ngModel)]="months"
+      min="2"
+      placeholder="Minimum 2 months"
     />
 
   </div>
@@ -40,6 +46,17 @@
     Calculate
 
   </button>
+
+  @if (
+    initialValue <= 0 ||
+    months <= 1
+  ) {
+
+    <p class="error">
+      Please enter a positive value
+      and at least 2 months.
+    </p>
+  }
 
   @if (errorMessage) {
 

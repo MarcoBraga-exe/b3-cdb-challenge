@@ -34,12 +34,24 @@ export class CdbCalculator {
 
   errorMessage = '';
 
-  constructor(
-    private cdbService:
-    CdbService
-  ) {}
+constructor(
+  private readonly cdbService:
+  CdbService
+) {}
 
   calculate(): void {
+
+    // Prevent invalid submit
+    if (
+      this.initialValue <= 0 ||
+      this.months <= 1
+    ) {
+
+      this.result =
+        undefined;
+
+      return;
+    }
 
     this.errorMessage = '';
 
@@ -52,13 +64,18 @@ export class CdbCalculator {
           this.months
       })
       .subscribe({
-        next: (response) => {
+
+        next: (
+          response
+        ) => {
 
           this.result =
             response;
         },
 
-        error: (error) => {
+        error: (
+          error
+        ) => {
 
           this.result =
             undefined;
